@@ -1,62 +1,77 @@
-.driver-container {
+.container {
     width: 90%;
-    margin: 20px auto;
-    padding: 20px;
-    background: #f9f9f9;
-    border-radius: 10px;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #fdfdfd;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    text-align: center; /* Center all inside content */
 }
 
 .title {
-    text-align: center;
-    font-size: 24px;
-    color: #333;
-    margin-bottom: 20px;
+    font-size: 32px;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 30px;
 }
 
 .search-container {
-    text-align: center;
-    margin-bottom: 20px;
+    margin-bottom: 30px;
 }
 
 .search-bar {
-    width: 50%;
-    padding: 8px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
+    width: 60%;
+    max-width: 500px;
+    padding: 10px 15px;
+    border: 2px solid #007bff;
+    border-radius: 30px;
     font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.search-bar:focus {
+    outline: none;
+    border-color: #0056b3;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.5);
 }
 
 .driver-table {
     width: 100%;
     border-collapse: collapse;
-    background: #fff;
-    border-radius: 5px;
+    margin-top: 20px;
+    background: #ffffff;
+    border-radius: 10px;
     overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
 }
 
 .driver-table th, .driver-table td {
-    padding: 10px;
+    padding: 15px;
     text-align: center;
-    border-bottom: 1px solid #ddd;
+    border-bottom: 1px solid #eee;
 }
 
 .driver-table th {
-    background: #007bff;
-    color: #fff;
-    font-weight: bold;
+    background: linear-gradient(45deg, #007bff, #00c6ff);
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 16px;
 }
 
 .driver-table tr:hover {
-    background: #f1f1f1;
+    background: #f9f9f9;
+    transition: background 0.3s ease;
 }
 
 .updaten-button, .delete-button {
-    padding: 6px 12px;
+    padding: 8px 16px;
     border: none;
-    border-radius: 5px;
+    border-radius: 25px;
     font-size: 14px;
+    font-weight: 500;
     cursor: pointer;
+    transition: all 0.3s ease;
 }
 
 .updaten-button {
@@ -72,22 +87,28 @@
 
 .updaten-button:hover {
     background: #218838;
+    transform: scale(1.05);
 }
 
 .delete-button:hover {
     background: #c82333;
+    transform: scale(1.05);
 }
 
 .generate-report-button {
-    display: block;
-    width: 200px;
-    margin: 20px auto;
+    margin-top: 30px;
     background-color: #007bff;
     color: white;
-    padding: 10px;
-    font-size: 16px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
 }
 
 .generate-report-button:hover {
     background-color: #0056b3;
+    transform: scale(1.05);
 }

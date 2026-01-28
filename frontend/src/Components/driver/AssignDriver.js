@@ -182,7 +182,7 @@ const AssignDriver = () => {
 
   return (
     <div className="container">
-      <h2>Assign Driver</h2>
+      
       {bookings.length > 0 ? (
         <table>
           <thead>
